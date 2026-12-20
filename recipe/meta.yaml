@@ -3,7 +3,7 @@
 
 package:
   name: r-slope
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 85205b949a9e61c5154425e2b6149b436ec08c5917cc4987726b214594edf635
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
